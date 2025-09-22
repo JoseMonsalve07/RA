@@ -1,0 +1,26 @@
+Today… I will continue working on the design of my personal project, the cryptocurrency educational webpage.
+(Pausa breve)
+
+My main focus will be on the login and sign up forms.
+I want to improve the styles, so they look more attractive and professional… but at the same time I want to keep the minimalistic style with soft colors that I already started.
+(Pausa)
+
+I will also add some basic validations to the form fields.
+For example… checking if the email format is valid… and if the password has the correct length.
+This way, the forms will not only look better, but they will also give a better user experience.
+(Pausa)
+
+After that, I plan to keep working on the dashboard view.
+I want to improve the layout of the main section, especially the cards area.
+The idea is to make it more organized and ready to display dynamic content in the future.
+(Pausa)
+
+I also want to add some icons to the navigation bar, and test how they integrate with the design…
+so the navigation feels clearer… and more visual.
+(Pausa)
+
+Finally, I will spend some time refining the footer.
+My idea is to style it better, so the contact information and the social media links are easier to find… and consistent with the general look of the webpage.
+(Pausa larga para cierre)
+
+So that’s my plan for today.

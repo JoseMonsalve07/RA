@@ -1,0 +1,9 @@
+Yesterday I worked on the base of my personal project, it’s about a cryptocurrency educational webpage. I started creating the structure of the log in form and the sign up form, so I defined the fields that are necessary, like email, username and password. For now, I just created the layout with HTML and a little bit of CSS to make sure everything is organized and clean.
+
+After that, I worked on the dashboard view. In this part I added a header with the navigation bar. The idea is that from this header the user can access the main sections of the webpage in a very simple way. For the navigation I created placeholders for now, like “Home”, “Courses”, “Community” and “Profile”.
+
+Then I added the main section of the dashboard. This section will show the most important information for the user. At this moment, I only created the basic structure, with a title, a small welcome message and a space for cards that later will display data like crypto news, current prices and maybe some learning progress.
+
+I also created a footer. In the footer I added contact information, like an email and some placeholder social media links. The idea is to keep it simple but at the same time useful, so the user can easily find how to contact the team or follow updates.
+
+Besides the structure, I also started thinking about the design. I’m trying to keep a minimalistic style, with soft colors and a clear layout. For now, I used basic CSS, but in the next steps I want to improve the styles and make the UI more attractive and professional.

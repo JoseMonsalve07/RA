@@ -1,0 +1,25 @@
+Tomorrow… I will focus on making the project more interactive.
+(Pausa breve)
+
+First, I want to add JavaScript to handle the login and sign up forms.
+This will allow the validations to be not only visual… but also functional.
+For example, the user will get feedback in real time… if the email is not valid, or if the password is too short.
+(Pausa)
+
+Then, I plan to start preparing the dashboard for dynamic data.
+I will create placeholders with dummy content, simulating real information… like cryptocurrency prices, or crypto news.
+This will help me test the design… and see how the layout adapts when real content is displayed.
+(Pausa)
+
+I also want to spend time improving the navigation bar.
+My plan is to make the links interactive…
+for example, highlighting the active section, and adding small animations when the user clicks… or hovers over the icons.
+(Pausa)
+
+Finally, if I still have some time…
+I will review the general styles of the page.
+The idea is to make sure the header, the main, and the footer are all consistent…
+and that everything follows the same minimalistic visual language.
+(Pausa larga para cierre)
+
+So that’s what I will be focusing on tomorrow.

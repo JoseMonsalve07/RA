@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "book_id": 1,
+        "reviewer_id": 4,
+        "rating": 5,
+        "comment": "Un clásico impresionante, lectura obligatoria.",
+        "created_at": "2023-12-02T09:20:00.000Z"
+    },
+    {
+        "id": 2,
+        "book_id": 3,
+        "reviewer_id": 6,
+        "rating": 4,
+        "comment": "Muy entretenido, aunque algunas partes se sienten largas.",
+        "created_at": "2023-12-05T18:45:00.000Z"
+    },
+    {
+        "id": 3,
+        "book_id": 2,
+        "reviewer_id": 5,
+        "rating": 3,
+        "comment": "La historia es buena pero la narrativa es lenta.",
+        "created_at": "2023-12-06T14:10:00.000Z"
+    }
+]

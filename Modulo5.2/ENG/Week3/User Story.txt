@@ -1,0 +1,11 @@
+User Story:
+
+As a user, 
+I want to log in with my email and password, 
+so that I can access my acount securely
+
+Acceptance Criteria:
+
+given i'm on the login page
+when i enter valid email and password
+then i get acces to my account

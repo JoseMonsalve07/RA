@@ -1,0 +1,33 @@
+[
+    {
+        "id": 1,
+        "book_id": 2,
+        "borrower_id": 4,
+        "owner_id": 2,
+        "loan_date": "2023-11-01T10:15:00.000Z",
+        "return_date": "2023-11-15T10:15:00.000Z",
+        "actual_return_date": null,
+        "status": "active"
+    },
+    {
+        "id": 2,
+        "book_id": 3,
+        "borrower_id": 5,
+        "owner_id": 3,
+        "loan_date": "2023-09-10T14:30:00.000Z",
+        "return_date": "2023-09-25T14:30:00.000Z",
+        "actual_return_date": "2023-09-27T16:00:00.000Z",
+        "status": "late"
+    },
+    {
+        "id": 3,
+    "book_id": 1,
+    "borrower_id": 6,
+    "owner_id": 1,
+    "loan_date": "2023-12-01T08:00:00.000Z",
+    "return_date": "2023-12-10T08:00:00.000Z",
+    "actual_return_date": "2023-12-09T19:30:00.000Z",
+    "status": "returned"
+    }
+
+]

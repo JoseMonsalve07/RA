@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "title": "Cien años de soledad",
+        "author": "Gabriel García Márquez",
+        "isbn": "0-9231-6350-6",
+        "genre": "genre",
+        "language": "spanish",
+        "cover_url": "image1",
+        "description": "Example description for this book",
+        "owner_id": 1,
+        "status": "available",
+        "created_at": "2023-09-16T11:18:35.242Z"
+    },
+    {
+        "id": 2,
+        "title": "El amor en los tiempos del cólera",
+        "author": "Gabriel García Márquez",
+        "isbn": "1-8453-6210-9",
+        "genre": "romantic novel",
+        "language": "spanish",
+        "cover_url": "image2",
+        "description": "Story of a love that survives the passage of time.",
+        "owner_id": 2,
+        "status": "borrowed",
+        "created_at": "2025-10-05T09:45:12.000Z"
+    },
+    {
+        "id": 3,
+        "title": "Don Quijote de la Mancha",
+        "author": "Miguel de Cervantes",
+        "isbn": "0-553-21324-0",
+        "genre": "classic",
+        "language": "spanish",
+        "cover_url": "image3",
+        "description": "The adventures of a knight errant and his faithful squire.",
+        "owner_id": 3,
+        "status": "inactive",
+        "created_at": "2023-11-12T15:27:50.000Z"
+    }
+
+]

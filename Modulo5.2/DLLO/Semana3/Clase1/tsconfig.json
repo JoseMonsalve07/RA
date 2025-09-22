@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    /* 🛠️ Salida */
+    "outDir": "./dist",               // Carpeta donde quedará el JS compilado
+    "rootDir": "./src",               // Carpeta donde está tu código fuente
+
+    /* 📦 Módulos */
+    "target": "ES2022",               // Genera JS moderno (Node 18+ lo soporta)
+    "module": "nodenext",             // Soporta ESM y CommonJS
+    "moduleResolution": "nodenext",   // Resolución de módulos para Node
+    "allowImportingTsExtensions": true, // Permite importar archivos .ts
+
+    /* 🔐 Compatibilidad */
+    "esModuleInterop": true,          // Para importar módulos CommonJS como express
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+
+    /* ✅ Seguridad */
+    "strict": true                    // Activa todas las comprobaciones estrictas
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}

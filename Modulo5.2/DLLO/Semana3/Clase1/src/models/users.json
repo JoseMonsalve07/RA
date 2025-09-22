@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Jose",
+        "last_name": "Monsalve",
+        "email": "jose@mail.com",
+        "password_hash": "a123",
+        "phone": "3011234567",
+        "address": "Cra 01",
+        "role": "admin",
+        "created_at": "2023-09-16T11:18:35.242Z",
+        "updated_at": "2025-10-11T11:18:35.242Z"
+    },
+    {
+        "id": 2,
+        "name": "Matías",
+        "last_name": "Rivera",
+        "email": "matias@mail.com",
+        "password_hash": "a12023",
+        "phone": "3001236567",
+        "address": "Cra 12",
+        "role": "user",
+        "created_at": "2025-11-11T11:18:35.242Z",
+        "updated_at": "2025-10-11T11:18:35.242Z"
+    },
+    {
+        "id": 3,
+        "name": "Jesús",
+        "last_name": "Díaz",
+        "email": "jesus@mail.com",
+        "password_hash": "jes1015",
+        "phone": "3110503985",
+        "address": "Cra 21",
+        "role": "user",
+        "created_at": "2024-09-05T11:18:35.242Z",
+        "updated_at": "2025-10-11T11:18:35.242Z"
+    }
+]

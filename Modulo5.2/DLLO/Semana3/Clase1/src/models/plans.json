@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "basic",
+        "price": "monthly",
+        "max_books_per_month": 5,
+        "description": "Example decription."
+    },
+    {
+        "id": 2,
+        "name": "basic",
+        "price": "annual",
+        "max_books_per_month": 10,
+        "description": "Example decription."
+    },
+    {
+        "id": 3,
+        "name": "premium",
+        "price": "annual",
+        "max_books_per_month": 20,
+        "description": "Example decription."
+    }
+]

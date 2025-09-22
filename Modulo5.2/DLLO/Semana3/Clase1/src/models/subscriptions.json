@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "user_id": 1,
+        "plan_id": 2,
+        "start_date": "2024-05-11T11:18:35.242Z",
+        "end_date": "2024-10-11T11:18:35.242Z",
+        "status": "expired"
+    },
+    {
+        "id": 2,
+        "user_id": 2,
+        "plan_id": 1,
+        "start_date": "2025-05-11T11:18:35.242Z",
+        "end_date": "2026-10-11T11:18:35.242Z",
+        "status": "active"
+    },
+    {
+        "id": 3,
+        "user_id": 3,
+        "plan_id": 2,
+        "start_date": "2025-10-10T11:18:35.242Z",
+        "end_date": "2025-10-11T11:18:35.242Z",
+        "status": "canceled"
+    }
+]
